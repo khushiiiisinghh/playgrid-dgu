@@ -1,0 +1,6 @@
+{
+  "name": "PlayGrid DGU",
+  "description": "Campus pickup sports matchmaker and roster organizer for DGU students with RFC 6238 two-factor authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
